@@ -13,16 +13,16 @@
   <text x="25" y="35" class="title">Most Used Languages</text>
   <text x="515" y="35" class="sub" text-anchor="end">27 repositories · public &amp; private</text>
   <clipPath id="bar"><rect x="25" y="62" width="490" height="10" rx="5"/></clipPath>
-  <g clip-path="url(#bar)" class="bar"><rect x="25.00" y="62" width="296.60" height="10" fill="#3178c6"/><rect x="321.60" y="62" width="94.63" height="10" fill="#f1e05a"/><rect x="416.22" y="62" width="22.91" height="10" fill="#663399"/><rect x="439.13" y="62" width="21.98" height="10" fill="#e34c26"/><rect x="461.11" y="62" width="20.78" height="10" fill="#41b883"/><rect x="481.89" y="62" width="4.90" height="10" fill="#3D6117"/><rect x="486.79" y="62" width="4.76" height="10" fill="#A97BFF"/><rect x="491.55" y="62" width="4.42" height="10" fill="#b07219"/></g>
+  <g clip-path="url(#bar)" class="bar"><rect x="25.00" y="62" width="298.08" height="10" fill="#3178c6"/><rect x="323.08" y="62" width="93.80" height="10" fill="#f1e05a"/><rect x="416.88" y="62" width="22.91" height="10" fill="#663399"/><rect x="439.79" y="62" width="21.78" height="10" fill="#e34c26"/><rect x="461.58" y="62" width="20.60" height="10" fill="#41b883"/><rect x="482.18" y="62" width="4.85" height="10" fill="#3D6117"/><rect x="487.03" y="62" width="4.72" height="10" fill="#A97BFF"/><rect x="491.76" y="62" width="4.38" height="10" fill="#b07219"/></g>
     <g transform="translate(25,100)" class="item" style="animation-delay:150ms">
       <circle cx="5" cy="-4" r="5" fill="#3178c6"/>
       <text x="18" y="0" class="lang">TypeScript</text>
-      <text x="225" y="0" class="pct" text-anchor="end">60.5%</text>
+      <text x="225" y="0" class="pct" text-anchor="end">60.8%</text>
     </g>
     <g transform="translate(285,100)" class="item" style="animation-delay:270ms">
       <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
       <text x="18" y="0" class="lang">JavaScript</text>
-      <text x="225" y="0" class="pct" text-anchor="end">19.3%</text>
+      <text x="225" y="0" class="pct" text-anchor="end">19.1%</text>
     </g>
     <g transform="translate(25,126)" class="item" style="animation-delay:390ms">
       <circle cx="5" cy="-4" r="5" fill="#663399"/>
@@ -32,7 +32,7 @@
     <g transform="translate(285,126)" class="item" style="animation-delay:510ms">
       <circle cx="5" cy="-4" r="5" fill="#e34c26"/>
       <text x="18" y="0" class="lang">HTML</text>
-      <text x="225" y="0" class="pct" text-anchor="end">4.5%</text>
+      <text x="225" y="0" class="pct" text-anchor="end">4.4%</text>
     </g>
     <g transform="translate(25,152)" class="item" style="animation-delay:630ms">
       <circle cx="5" cy="-4" r="5" fill="#41b883"/>
