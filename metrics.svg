@@ -13,11 +13,11 @@
   <text x="25" y="35" class="title">Most Used Languages</text>
   <text x="515" y="35" class="sub" text-anchor="end">27 repositories · public &amp; private</text>
   <clipPath id="bar"><rect x="25" y="62" width="490" height="10" rx="5"/></clipPath>
-  <g clip-path="url(#bar)" class="bar"><rect x="25.00" y="62" width="298.22" height="10" fill="#3178c6"/><rect x="323.22" y="62" width="93.73" height="10" fill="#f1e05a"/><rect x="416.95" y="62" width="22.90" height="10" fill="#663399"/><rect x="439.85" y="62" width="21.77" height="10" fill="#e34c26"/><rect x="461.62" y="62" width="20.59" height="10" fill="#41b883"/><rect x="482.20" y="62" width="4.85" height="10" fill="#3D6117"/><rect x="487.06" y="62" width="4.72" height="10" fill="#A97BFF"/><rect x="491.77" y="62" width="4.38" height="10" fill="#b07219"/></g>
+  <g clip-path="url(#bar)" class="bar"><rect x="25.00" y="62" width="298.77" height="10" fill="#3178c6"/><rect x="323.77" y="62" width="93.41" height="10" fill="#f1e05a"/><rect x="417.17" y="62" width="23.00" height="10" fill="#663399"/><rect x="440.17" y="62" width="21.67" height="10" fill="#e34c26"/><rect x="461.85" y="62" width="20.50" height="10" fill="#41b883"/><rect x="482.35" y="62" width="4.83" height="10" fill="#3D6117"/><rect x="487.18" y="62" width="4.70" height="10" fill="#A97BFF"/><rect x="491.87" y="62" width="4.36" height="10" fill="#b07219"/></g>
     <g transform="translate(25,100)" class="item" style="animation-delay:150ms">
       <circle cx="5" cy="-4" r="5" fill="#3178c6"/>
       <text x="18" y="0" class="lang">TypeScript</text>
-      <text x="225" y="0" class="pct" text-anchor="end">60.9%</text>
+      <text x="225" y="0" class="pct" text-anchor="end">61.0%</text>
     </g>
     <g transform="translate(285,100)" class="item" style="animation-delay:270ms">
       <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
