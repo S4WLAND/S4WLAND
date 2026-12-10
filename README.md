@@ -5,8 +5,8 @@
 <h1 align="center">Stifh Barragan</h1>
 
 <p align="center">
-  <b>Software Architect & Engineer</b> · Solutions Architecture and AI-First Systems<br>
-  <sub>6+ years taking systems from the first client conversation to production</sub>
+  <b>Software Engineer & Architect</b> · Forward Deployed Engineer · Cloud and Infrastructure Consulting<br>
+  <sub>8+ years taking systems from the first client conversation to production</sub>
 </p>
 
 <p align="center">
@@ -23,14 +23,14 @@
 
 ## 👨‍💻 About Me
 
-I design and build systems that scale. With **6+ years** in software development, my focus has shifted from writing code to **architecting solutions**: requirements interpretation, domain and data modeling, API contract design, and the architecture and infrastructure decisions behind them. Currently **Software Architect at VencejosLab**, with AI agents as part of the toolchain.
+I'm a software engineer with **8+ years** in the industry. I started as a developer and, project by project, grew into my current role as a **Forward Deployed Engineer at VencejosLab**. Along the way I've built business implementations, integrated a wide range of APIs and technologies, created an internal framework that changed how our team delivers, and today I shape **cloud, self-managed and hybrid** proposals for companies across several industries in Argentina. I work close to clients and their end customers, teammates, providers and partner consultancies, and I'm currently studying toward the **AWS Cloud Solutions Architect Professional Certificate**.
 
-- 🏗️ Migrating legacy systems (.NET Framework, Java 8) to modern, layered architectures
-- 🏢 Architecting **multi-tenant** platforms with versioned API contracts and IAM design
-- ⚡ Designing **event-driven** async processing: queues, workers, idempotency, race conditions
-- 📐 Designing database models and API specifications
-- 🔄 Orchestrating CI/CD pipelines that improve team velocity
-- 📝 Researching distributed systems (Physarum-inspired routing & CRDTs) and LoRA / PEFT
+- ☁️ Leading consulting engagements: discovery, needs analysis and **cloud, VPS or hybrid** proposals with cost model and migration roadmap
+- 💸 Hybrid architectures that bring projected annual infrastructure bills from **up to US$3M down to under US$100K**
+- 🔁 Migrations **from cloud to high-performance VPS and back**, depending on the workload
+- 🤖 AI solutions in production: **RAG**, AI agents, **MCP**, vector databases, LLM harness and guardrails, low-cost LLM integrations
+- 🧩 Built an **MCP-based delivery orchestration framework** that made delivery **70% faster**
+- 🏢 Architecting **multi-tenant** platforms, event-driven serverless pipelines and multi-tenant cloud IoT on AWS
 
 ---
 
@@ -38,15 +38,21 @@ I design and build systems that scale. With **6+ years** in software development
 
 | Role | Company | Period |
 |------|---------|--------|
-| **Software Architect** | VencejosLab · Corrientes, AR (Hybrid) | Feb 2026 – Present |
+| **Forward Deployed Engineer** | VencejosLab · Corrientes, AR (Hybrid) | Oct 2026 – Present |
+| **Software Architect** | VencejosLab · Corrientes, AR (Hybrid) | Feb 2026 – Oct 2026 |
 | **Software Engineer** | VencejosLab · Corrientes, AR (Hybrid) | Jul 2025 – Feb 2026 |
-| **Independent Consultant · Software Engineer** | Remote | Jun 2021 – Jul 2025 |
-| **Software Developer** | Textknow · Bogotá, CO | May 2018 – Aug 2020 |
+| **Independent Consultant · Cloud Solutions Consultant** | Remote | Jun 2021 – Jul 2025 |
+| **Full-Stack Developer (Product and Platform)** | TextKnow · Bogotá, CO | May 2018 – Aug 2020 |
 
 ---
 
 ## 🎯 Core Competencies
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Cloud_&_Hybrid-AWS_·_GCP_·_VPS-0D1117?style=for-the-badge&logo=amazonwebservices&logoColor=00FF7F" />
+  <img src="https://img.shields.io/badge/FinOps-Cost_&_Migration_Modeling-0D1117?style=for-the-badge&logo=cashapp&logoColor=00FF7F" />
+  <img src="https://img.shields.io/badge/AI_Solutions-RAG_·_Agents_·_MCP-0D1117?style=for-the-badge&logo=openai&logoColor=00FF7F" />
+</p>
 <p align="center">
   <img src="https://img.shields.io/badge/System_Design-Scalable_Architectures-0D1117?style=for-the-badge&logo=blueprint&logoColor=00FF7F" />
   <img src="https://img.shields.io/badge/Clean_Architecture-SOLID_&_DDD-0D1117?style=for-the-badge&logo=buffer&logoColor=00FF7F" />
@@ -131,11 +137,12 @@ I design and build systems that scale. With **6+ years** in software development
 
 ## 🎓 Education & Certifications
 
-**🎓 B.Eng. Computer and Systems Engineering**  
-Universidad Nacional de Colombia · 2020 – 2026
+**🎓 B.S. Computer Engineering (Systems Engineering)**  
+Universidad Nacional de Colombia · Aug 2020 – In progress
 
 **📜 Professional Certifications**
-- 🏛️ **University of Alberta** — Software Design and Architecture Specialization
+- ☁️ **Amazon Web Services** — AWS Cloud Solutions Architect Professional Certificate *(in progress)*
+- 🏛️ **University of Alberta** — Software Design and Architecture Specialization (2026)
 - 🔵 **IBM** — Applied DevOps Engineering Professional Certificate
 - ☕ **IBM** — Java Developer Professional Certificate
 
